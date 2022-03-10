@@ -2,9 +2,10 @@
 ### Intros and Expectations of the Class (20min)
 - Intros - what is your experience and interests? Why are you interested in this work?
 - Our goals:
-- Co-designing the network with server stewards
-- Projects for the network
-- Exploration of energy or ecologically centered design.
+  - Co-designing the network with server stewards
+  - Developing projects for the network
+  - Exploration of energy/ecologically centered design.
+  - Exploration of low carbon art and research methods
 
 ### Tour of solar protocol (15min)
 - Tour of website
