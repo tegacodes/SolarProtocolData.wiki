@@ -1,5 +1,6 @@
 ## Session 1
-Intros. What is your experience? What is your interest in the project/workshop?
+Intros. 
+* What is your experience? What is your interest in the project/workshop?
 Our goals:
 * Co-designing Solar Protocol project
 * Experimentation with project and design ideas for SP network
