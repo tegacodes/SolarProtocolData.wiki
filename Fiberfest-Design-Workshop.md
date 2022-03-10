@@ -26,10 +26,9 @@ Overview of key conceptual ideas and introduction of design briefs:
 
 For next class:
 * Audit the size of some websites and estimate their carbon emissions
-* Explore the design briefs
-Read:
-* [Feminist server manifesto](https://areyoubeingserved.constantvzw.org/Summit_afterlife.xhtml)
-* Joana Moll [Deep Carbon](https://researchvalues2018.wordpress.com/2018/01/03/joana-moll-deep-carbon/).
+* Explore and consider the design briefs.  
+* Read [Feminist server manifesto](https://areyoubeingserved.constantvzw.org/Summit_afterlife.xhtml)
+* Read Joana Moll [Deep Carbon](https://researchvalues2018.wordpress.com/2018/01/03/joana-moll-deep-carbon/).
 
 ## Session 2: Designing with Natural Logic
 
