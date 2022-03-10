@@ -23,7 +23,9 @@ _Our goals:_
   * What is the difference between these.
   * How to run python scripts on the local server.
 
-#### Introduce and discussion of [project prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Notes-on-Data-Projects)
+#### Introduce and discussion of projects
+* Key examples of [resources](https://github.com/tegacodes/SolarProtocolData/wiki/Resources)
+* [Project prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Notes-on-Data-Projects)
 
 #### To do for next class:
 * create a program that makes an api call. 
