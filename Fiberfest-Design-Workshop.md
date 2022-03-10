@@ -47,4 +47,4 @@ Exercise:
 * If this then that 
 
 ## Session 3: Discussion & Reflection
-* Sharing concepts and discussion 
+* Sharing concepts and discussion in last 30 minutes of the session. 
