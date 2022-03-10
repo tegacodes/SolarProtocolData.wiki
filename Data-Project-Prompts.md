@@ -14,4 +14,6 @@ Control typography
   * Energy data
   * Network behavior
   * Geographic representation
+  * Route tracing
+  * Response time
 * Conceptual development of services or projects for SP in general. Eg. ocial media
