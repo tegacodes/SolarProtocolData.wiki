@@ -3,5 +3,5 @@
 - [Resources](https://github.com/tegacodes/SolarProtocolData/wiki/Resources)
 
 ## 2022
-- Fiberfest Design Workshop
+- [Fiberfest Design Workshop](https://github.com/tegacodes/SolarProtocolData/wiki/Fiberfest-Design-Workshop)
 - Fiberfest Data Workshop
