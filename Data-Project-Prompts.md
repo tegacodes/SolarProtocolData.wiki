@@ -16,4 +16,12 @@ Control typography
   * Geographic representation
   * Route tracing
   * Response time
-* Conceptual development of services or projects for SP in general. Eg. ocial media
+* Conceptual development of services or projects for SP in general. Eg. social media
+
+Contributions to Solar Protocol:
+* Documentation
+* Educational resources (tutorials, more data examples etc)
+* Redesign of network page or library page on the website
+* Code clean up and unit testing
+
+
