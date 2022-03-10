@@ -8,8 +8,8 @@ Intros and Expectations of the Class (20min)
   - Exploration of low carbon art and research methods
 
 Tour of solar protocol (15min)
-- Tour of website
-- Overview of data collected and made available through API
+- Tour of [website](http://solarprotocol.net/)
+- Overview of [data and API](http://solarprotocol.net/api/v2/)
 
 Materiality and energy impacts of the internet (20 min) 
 
@@ -34,8 +34,11 @@ For next class:
 * Read Joana Moll [Deep Carbon](https://researchvalues2018.wordpress.com/2018/01/03/joana-moll-deep-carbon/).
 
 ## Session 2: Designing with Natural Logic
+* Projects exploring intermittency + natural logic
+  * feral.earth
+  * Being Radiotropic
+  * Die with Me
 
-* Intermittency + natural logics
 * Discussion of terminology
   * “Active server”
   * “Point of entry”
