@@ -1,6 +1,6 @@
 
 - [Solar Protocol website](http://solarprotocol.net/)
-- [Solar Protocol API](http://solarprotocol.net/api/v1/)
+- [Solar Protocol API](http://solarprotocol.net/api/v2/)
 - [Resources](https://github.com/tegacodes/SolarProtocolData/wiki/Resources)
 
 ## 2022 Solar Protocol Workshops
