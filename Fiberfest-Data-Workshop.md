@@ -1,4 +1,4 @@
-# Session 1
+## Session 1
 Intros. What is your experience? What is your interest in the project/workshop?
 Our goals:
 * Co-designing Solar Protocol project
@@ -29,12 +29,12 @@ To do for next class:
 * Read [Feminist server manifesto](https://areyoubeingserved.constantvzw.org/Summit_afterlife.xhtml)
 * Optional reading Joana Moll [Deep Carbon](https://researchvalues2018.wordpress.com/2018/01/03/joana-moll-deep-carbon/).
 
-# Session 2
+## Session 2
 Respond to student projects on a case by case basis
 Breakout groups and deeper dives into aspects of the system:
 * Eg. static web development such as Jinja => https://jinja.palletsprojects.com/en/3.0.x/ 
 * Weather and environmental data
 
-# Session 3
+## Session 3
 * Troubleshoot projects
 * Project/concept share and discussion with Design Track group
