@@ -8,7 +8,7 @@
 
 ### Tour of solar protocol (15min)
 - Tour of website
-- Overview of data collected and available through API
+- Overview of data collected and made available through API
 
 ### Materiality and energy impacts of the internet (20 min) 
 
