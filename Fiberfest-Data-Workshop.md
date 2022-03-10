@@ -8,8 +8,8 @@ _Our goals:_
 * Feedback and input on the API and network data
 
 #### Tour of solar protocol
-* Front and backend of [project](http://solarprotocol.net/api/v2/)
-* Overview of software and hardware stack
+* [Project website](http://solarprotocol.net/api/v2/)
+* Overview of [hardware](https://docs.google.com/document/d/1JErF9BTZ0PJqTYizKsbufNywM0OAiGEPdE7eItEyTxQ)
 
 #### Overview of technical ideas:
 * Terminology
@@ -17,7 +17,7 @@ _Our goals:_
   * “Point of entry”
 * Intro to charge controller and data collected
   * What is each datapoint and what does it mean?
-  * Intro to API documentation and tour of the explorer page 
+  * Intro to [API documentation](http://solarprotocol.net/api/v2/) and tour of the explorer page 
   * Data formats and network data 
 * Overview of examples in Gizeh and p5.js.
   * What is the difference between these.
