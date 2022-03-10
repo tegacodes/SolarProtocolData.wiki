@@ -20,10 +20,12 @@ Projects and tools (20min)
 * Live Internet Stats gives live data on internet usage: [https://www.internetlivestats.com/](https://www.internetlivestats.com/) 
 * Tool for grading the sustainability of websites: [https://ecograder.com/](https://ecograder.com/) 
 
-Overview of key conceptual ideas and introduction of design briefs: 
+Overview of key conceptual ideas
 * Energy centered design
 * Energy flexible interfaces
 * Natural intelligence 
+
+Discussion of [design prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Solar-Protocol-Design-Prompts).
 
 For next class:
 * Audit the size of some websites and estimate their carbon emissions
