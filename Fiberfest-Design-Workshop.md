@@ -43,6 +43,8 @@ For next class:
   * “Active server”
   * “Point of entry”
 
+Exercise:
+* If this then that 
 
 ## Session 3: Discussion & Reflection
 * Sharing concepts and discussion 
