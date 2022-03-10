@@ -37,4 +37,4 @@ Breakout groups and deeper dives into aspects of the system:
 
 # Session 3
 * Troubleshoot projects
-* Project/concept share and discussion with Design Track,
+* Project/concept share and discussion with Design Track group
