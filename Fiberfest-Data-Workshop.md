@@ -2,7 +2,7 @@
 #### Intros 
 * What is your experience? What is your interest in the project/workshop? 
 
-Our goals:
+_Our goals:_
 * Co-designing Solar Protocol project
 * Experimentation with project and design ideas for SP network
 * Feedback and input on the API and network data
