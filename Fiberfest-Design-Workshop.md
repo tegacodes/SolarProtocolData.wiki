@@ -20,22 +20,23 @@
 * Tool for grading the sustainability of websites: [https://ecograder.com/](https://ecograder.com/) 
 
 Overview of key conceptual ideas and introduction of design briefs: 
-Energy centered design
-Energy flexible interfaces
-Natural intelligence 
+* Energy centered design
+* Energy flexible interfaces
+* Natural intelligence 
 
-Readings:
-Feminist server manifesto.
-Joana Moll Deep Carbon
-Website audit exercise
+For next class:
+* Audit the size of some websites and estimate their carbon emissions
+* Explore the design briefs
+Read:
+* [Feminist server manifesto](https://areyoubeingserved.constantvzw.org/Summit_afterlife.xhtml)
+* Joana Moll [Deep Carbon](https://researchvalues2018.wordpress.com/2018/01/03/joana-moll-deep-carbon/).
+
+## Session 2: Designing with Natural Logic
+
+* Intermittency + natural logics
+* Discussion of terminology
+** “Active server”
+** “Point of entry”
 
 
-Day 2: Designing with Natural Logics
-
-Intermittency + natural logics
-Discussion of terminology
-“Active server”
-“Point of entry”
-
-
-Day 3: Reflections and concept discussion 
+## Session 3: Sharing concepts and discussion 
