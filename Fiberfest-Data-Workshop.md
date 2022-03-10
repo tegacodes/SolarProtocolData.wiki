@@ -19,7 +19,7 @@ _Our goals:_
   * What is each datapoint and what does it mean?
   * Intro to [API documentation](http://solarprotocol.net/api/v2/) and tour of the explorer page 
   * Data formats and network data 
-* Overview of examples in Gizeh and p5.js.
+* Overview of examples in [Gizeh](https://github.com/Zulko/gizeh) and [p5.js](https://p5js.org).
   * What is the difference between these.
   * How to run python scripts on the local server.
 
