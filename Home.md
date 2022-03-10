@@ -6,4 +6,5 @@
 - [Fiberfest Design Workshop](https://github.com/tegacodes/SolarProtocolData/wiki/Fiberfest-Design-Workshop)
 - [Fiberfest Data Workshop](https://github.com/tegacodes/SolarProtocolData/wiki/Fiberfest-Data-Workshop)
 
+Fiber Festival Program
 ![program](https://github.com/tegacodes/SolarProtocolData/blob/main/images/timetable.png)
