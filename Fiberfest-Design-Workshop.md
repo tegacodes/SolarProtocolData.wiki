@@ -35,8 +35,9 @@ Read:
 
 * Intermittency + natural logics
 * Discussion of terminology
-** “Active server”
-** “Point of entry”
+  * “Active server”
+  * “Point of entry”
 
 
-## Session 3: Sharing concepts and discussion 
+## Session 3: Discussion & Reflection
+* Sharing concepts and discussion 
