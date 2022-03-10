@@ -1,5 +1,5 @@
 ## Session 1: Energy and the Internet
-### Intros and Expectations of the Class (20min)
+Intros and Expectations of the Class (20min)
 - Intros - what is your experience and interests? Why are you interested in this work?
 - Our goals:
   - Co-designing the network with server stewards
@@ -7,13 +7,13 @@
   - Exploration of energy/ecologically centered design.
   - Exploration of low carbon art and research methods
 
-### Tour of solar protocol (15min)
+Tour of solar protocol (15min)
 - Tour of website
 - Overview of data collected and made available through API
 
-### Materiality and energy impacts of the internet (20 min) 
+Materiality and energy impacts of the internet (20 min) 
 
-### Projects and tools (20min)
+Projects and tools (20min)
 * [Principles of Sustainable Software Engineering](https://principles.green/).
 * [Website Carbon Calculator](https://www.websitecarbon.com/how-does-it-work/). This calculator gives several estimates to calculate carbon produced per GB of data. 
 * [Kyle McDonalds study](https://github.com/kylemcdonald/ethereum-emissions/blob/main/McDonald-Ethereum-Emissions.pdf) of the energy demand of ethereum has a useful table in it giving regional emissions factor estimates, in gCO2=kWh for a number of different countries. 
