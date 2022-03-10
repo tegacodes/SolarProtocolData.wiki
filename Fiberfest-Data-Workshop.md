@@ -8,7 +8,7 @@ _Our goals:_
 * Feedback and input on the API and network data
 
 #### Tour of solar protocol
-* Front and backend of project
+* Front and backend of [project](http://solarprotocol.net/api/v2/)
 * Overview of software and hardware stack
 
 #### Overview of technical ideas:
