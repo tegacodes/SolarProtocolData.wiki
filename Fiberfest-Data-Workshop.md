@@ -25,7 +25,7 @@ _Our goals:_
 
 #### Introduce and discussion of projects
 * Key examples of [resources](https://github.com/tegacodes/SolarProtocolData/wiki/Resources)
-* [Project prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Notes-on-Data-Projects)
+* [Data project prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Data-Workshop-Prompts)
 
 #### To do for next class:
 * create a program that makes an api call. 
