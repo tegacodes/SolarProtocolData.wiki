@@ -20,8 +20,8 @@ _Our goals:_
   * What is each datapoint and what does it mean?
   * Intro to [API documentation](http://solarprotocol.net/api/v2/) and tour of the explorer page 
   * Data formats and network data 
-  * "PV-power" to determine which server is producing the most energy. "PV-power-H" dead value. "datetime" is local time for the active server. "scaled wattage" scales the W it down to equivalent for a 50W module. "battery voltage" changes based on how charged the battery is. battery-percent" indicates how charged the battery is.
-  * Duration inputs in the API explorer returns the data from calendar days.
+    * "PV-power" to determine which server is producing the most energy. "PV-power-H" dead value. "datetime" is local time for the active server. "scaled wattage" scales the W it down to equivalent for a 50W module. "battery voltage" changes based on how charged the battery is. battery-percent" indicates how charged the battery is.
+    * Duration inputs in the API explorer returns the data from calendar days.
 * Overview of examples in [Gizeh](https://github.com/Zulko/gizeh) and [p5.js](https://p5js.org).
   * What is the difference between these.
   * How to run python scripts on the local server.
