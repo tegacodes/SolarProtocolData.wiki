@@ -47,9 +47,9 @@ STEP 3 - FIND OUT HOW MUCH DATA WAS TRANSFERRED FROM THE SERVER
 * A box will pop up at the bottom or side of the window.
 * Click on the “Network” tab
 * Reload the page and watch the data transfer!
+![times](https://drive.google.com/file/d/1u_LPkQLzlM26Hkb4Ggc-K-Qd-ouhu1kp/view?usp=sharing)
 
 SOME ADDITIONAL NOTES
-
 * There are a lot of variables that can impact the results, like caching, browser, ad-blockers, account status, and more. Use your browser’s developer tools to see how much data was transferred. 
 * The total amount of requests and transferred data will usually appear at the bottom of the box.
 * To find a specific piece of data, it is helpful to sort by type.
@@ -61,7 +61,8 @@ STEP 4 - ESTIMATE THE CO2 PRODUCED BY ACCESSING YOUR SITE
 STEP 5 - QUESTION & REFLECT ON ITS ENERGY CONSUMPTION: 
 * Is there a relationship between the energy consumption and your experience accessing it?
 * What changes would you make to the website design or experience of using it, in order to lower its energy impact?
-* Going back to the question of usage, now that you have seen some data, does this inform your behavior? Do you need to access this website all the time? * What time of day would you need it most?  
+* Going back to the question of usage, now that you have seen some data, does this inform your behavior? Do you need to access this website all the time? 
+* What time of day would you need it most?  
 
 
 
