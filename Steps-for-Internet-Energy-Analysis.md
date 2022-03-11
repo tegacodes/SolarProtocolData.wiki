@@ -48,6 +48,13 @@ STEP 3 - FIND OUT HOW MUCH DATA WAS TRANSFERRED FROM THE SERVER
 * Click on the “Network” tab
 * Reload the page and watch the data transfer!
 
+SOME ADDITIONAL NOTES
+
+* There are a lot of variables that can impact the results, like caching, browser, ad-blockers, account status, and more. Use your browser’s developer tools to see how much data was transferred. 
+* The total amount of requests and transferred data will usually appear at the bottom of the box.
+* To find a specific piece of data, it is helpful to sort by type.
+* If it is an image, you can often preview it by clicking on it. It may be found in the response column to the right.
+
 STEP 4 - ESTIMATE THE CO2 PRODUCED BY ACCESSING YOUR SITE
 * Use a website carbon calculator such as https://www.websitecarbon.com/  to estimate the CO2 produced when the website is accessed. 
 
