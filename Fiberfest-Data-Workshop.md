@@ -12,7 +12,7 @@ _Our goals:_
 * [Zine on hardware and assembling server.](http://lowcarbonmethods.com/local/zine.html)
 * Overview of [hardware](https://docs.google.com/document/d/1JErF9BTZ0PJqTYizKsbufNywM0OAiGEPdE7eItEyTxQ)
 
-#### Overview of technical ideas:
+#### Overview of technical ideas
 * Terminology
   * “Active server”
   * “Point of entry”
