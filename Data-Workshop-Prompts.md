@@ -6,10 +6,7 @@ Ways to think about projects:
 Design prompts:
 * Experiments with logic. 
 Using the network dynamics as a logic which could be used to make things. Generative text, sound, imagery, navigating content etc. how might you use this logic to make decisions in computer programs?
-* Creative repurposing of data (unconventional, media explorations of data).
-Sound
-Graphics
-Control typography
+* Creative repurposing of data (unconventional, media explorations of data. eg. sounds, graphics, type etc.)
 * Visualizations of energy/environment data from server or network
   * Energy data
   * Network behavior
