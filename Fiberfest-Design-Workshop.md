@@ -1,6 +1,6 @@
 ## Session 1: Energy and the Internet
 Intros and Expectations of the Class (20min)
-- Intros - what is your experience and interests? Why are you interested in this work?
+- Intros - what is your background experience? Why are you interested in this work?
 - Our goals:
   - Co-designing the network with server stewards
   - Developing projects for the network
@@ -25,9 +25,9 @@ Projects exploring auditing and making the invisible visible:
 * Joana Moll. [Defooooorest.](http://www.janavirgin.com/CO2/DEFOOOOOOOOOOOOOOOOOOOOOREST_about.html) (2016)
 * [Low Tech Magazine](https://solar.lowtechmagazine.com/)
 * Branch Magazine [Sustainable design principles](https://branch.climateaction.tech/issues/issue-1/designing-branch-sustainable-interaction-design-principles/)
+* [Carbonalyser extension](https://theshiftproject.org/en/carbonalyser-browser-extension/)
 * Michael Saup, 2010. [Avatar Incarnation](http://www.z-n-e.info/?root=2&sub=0&id=260&pic=1&lang=en) and [details of the research here.](https://1001suns.com/avatar-the-avatar-of-avatar/)
 * Graham Harwood and Matsuko Yokokoji, 2010. [Coal Fired Computers](http://yoha.co.uk/cfc). More [images.](https://www.flickr.com/photos/marcwathieu/5470331821/in/photostream/)
-
 
 Overview of key conceptual ideas
 * Energy centered design
