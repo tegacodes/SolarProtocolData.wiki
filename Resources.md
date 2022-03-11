@@ -29,7 +29,9 @@
 * Julian Oliver.[ Harvest](https://julianoliver.com/output/harvest) (2018).
 * Joana Moll.[ CO2GLE](http://www.janavirgin.com/CO2/)<span style="text-decoration:underline;"> </span>(2014).
 * 100 rabbits.[ Lightweight computational tools](https://100r.co/site/home.html)
-* Austin Wade Smith_, _[Feral.Earth](http://feral.earth/)
+* Austin Wade Smith, [Feral.Earth](http://feral.earth/), (2021).
+* Michael Saup, 2010. [Avatar Incarnation](http://www.z-n-e.info/?root=2&sub=0&id=260&pic=1&lang=en) and [details of the research here.](https://1001suns.com/avatar-the-avatar-of-avatar/)
+* Graham Harwood and Matsuko Yokokoji, 2010. [Coal Fired Computers](http://yoha.co.uk/cfc). More [images.](https://www.flickr.com/photos/marcwathieu/5470331821/in/photostream/)
 
 
 #### **Redesigning servers, networks and platforms**
