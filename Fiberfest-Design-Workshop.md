@@ -51,7 +51,7 @@ For next class:
   * “Point of entry”
 
 Exercise:
-* If this then that 
+* Designing Logics: If this then that.
 
 ## Session 3: Discussion & Reflection
 * Sharing concepts and discussion in last 30 minutes of the session. 
