@@ -1,3 +1,5 @@
+[See this material in slides](https://docs.google.com/presentation/d/1m9PyrN4HFuPprDddIh_dV8wOu422fyb5xc24ZaDZrVQ/edit?usp=sharing)
+
 Overview:
 * Choose a website or internet services that you use often.
 * Reflect on your usage, consumption, behavior on the site. 
