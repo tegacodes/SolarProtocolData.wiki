@@ -34,7 +34,7 @@ Overview of key conceptual ideas
 * Energy flexible interfaces
 * Natural intelligence 
 
-Discussion of [design prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Solar-Protocol-Design-Prompts).
+Discussion of [design prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Design-Prompts).
 
 For next class:
 * Audit the size of some websites and estimate their carbon emissions
