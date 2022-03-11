@@ -19,6 +19,7 @@ Control typography
 * Conceptual development of services or projects for SP in general. Eg. social media
 
 Contributions to Solar Protocol:
+* Research in LCA
 * Documentation
 * Educational resources (tutorials, more data examples etc)
 * Redesign of network page or library page on the website
