@@ -9,6 +9,7 @@ _Our goals:_
 
 #### Tour of solar protocol
 * [Project website](http://solarprotocol.net/api/v2/)
+* [Zine on hardware and assembling server.](http://lowcarbonmethods.com/local/zine.html)
 * Overview of [hardware](https://docs.google.com/document/d/1JErF9BTZ0PJqTYizKsbufNywM0OAiGEPdE7eItEyTxQ)
 
 #### Overview of technical ideas:
