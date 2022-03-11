@@ -66,3 +66,4 @@
 * [Kyle McDonalds study](https://github.com/kylemcdonald/ethereum-emissions/blob/main/McDonald-Ethereum-Emissions.pdf) of the energy demand of ethereum has a useful table in it giving regional emissions factor estimates, in gCO2=kWh for a number of different countries. 
 * Live Internet Stats gives live data on internet usage: [https://www.internetlivestats.com/](https://www.internetlivestats.com/) 
 * Tool for grading the sustainability of websites: [https://ecograder.com/](https://ecograder.com/) 
+
