@@ -47,7 +47,7 @@ STEP 3 - FIND OUT HOW MUCH DATA WAS TRANSFERRED FROM THE SERVER
 * A box will pop up at the bottom or side of the window.
 * Click on the “Network” tab
 * Reload the page and watch the data transfer!
-![times](https://drive.google.com/file/d/1u_LPkQLzlM26Hkb4Ggc-K-Qd-ouhu1kp/view?usp=sharing)
+
 
 SOME ADDITIONAL NOTES
 * There are a lot of variables that can impact the results, like caching, browser, ad-blockers, account status, and more. Use your browser’s developer tools to see how much data was transferred. 
