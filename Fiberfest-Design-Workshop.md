@@ -34,11 +34,9 @@ Overview of key conceptual ideas
 * Energy flexible interfaces
 * Natural intelligence 
 
-Discussion of [design prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Design-Prompts).
-
 For next class:
 * Audit the size of some websites and estimate their carbon emissions [using the guide](https://github.com/tegacodes/SolarProtocolData/wiki/Steps-for-Internet-Energy-Analysis).
-* Explore and consider the design briefs.  
+* Explore and consider the [design prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Design-Prompts).
 * Read [Feminist server manifesto](https://areyoubeingserved.constantvzw.org/Summit_afterlife.xhtml)
 * Read Joana Moll [Deep Carbon](https://researchvalues2018.wordpress.com/2018/01/03/joana-moll-deep-carbon/).
 
