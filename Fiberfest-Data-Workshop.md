@@ -42,3 +42,7 @@ _Our goals:_
 ## Session 3
 * Troubleshoot projects
 * Project/concept share and discussion with Design Track group
+
+
+## Troubleshooting Gizeh installs:
+* Thread on installing on windows: https://github.com/Zulko/gizeh/issues/19 
