@@ -13,12 +13,21 @@ Tour of solar protocol (15min)
 
 Materiality and energy impacts of the internet (20 min) 
 
-Projects and tools (20min)
+Tools for calculating energy and carbon (20min)
 * [Principles of Sustainable Software Engineering](https://principles.green/).
 * [Website Carbon Calculator](https://www.websitecarbon.com/how-does-it-work/). This calculator gives several estimates to calculate carbon produced per GB of data. 
 * [Kyle McDonalds study](https://github.com/kylemcdonald/ethereum-emissions/blob/main/McDonald-Ethereum-Emissions.pdf) of the energy demand of ethereum has a useful table in it giving regional emissions factor estimates, in gCO2=kWh for a number of different countries. 
 * Live Internet Stats gives live data on internet usage: [https://www.internetlivestats.com/](https://www.internetlivestats.com/) 
 * Tool for grading the sustainability of websites: [https://ecograder.com/](https://ecograder.com/) 
+
+Projects exploring auditing and making the invisible visible:
+* Joana Moll. [CO2GLE](http://www.janavirgin.com/CO2/CO2GLE_about.html) (2014).
+* Joana Moll. [Defooooorest.](http://www.janavirgin.com/CO2/DEFOOOOOOOOOOOOOOOOOOOOOREST_about.html) (2016)
+* [Low Tech Magazine](https://solar.lowtechmagazine.com/)
+* Branch Magazine [Sustainable design principles](https://branch.climateaction.tech/issues/issue-1/designing-branch-sustainable-interaction-design-principles/)
+* Michael Saup, 2010. [Avatar Incarnation](http://www.z-n-e.info/?root=2&sub=0&id=260&pic=1&lang=en) and [details of the research here.](https://1001suns.com/avatar-the-avatar-of-avatar/)
+* Graham Harwood and Matsuko Yokokoji, 2010. [Coal Fired Computers](http://yoha.co.uk/cfc)
+
 
 Overview of key conceptual ideas
 * Energy centered design
