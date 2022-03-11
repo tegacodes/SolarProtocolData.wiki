@@ -28,7 +28,7 @@ _Our goals:_
 * [Data project prompts](https://github.com/tegacodes/SolarProtocolData/wiki/Data-Workshop-Prompts)
 
 #### To do for next class:
-* create a program that makes an api call and renders the data to the screen in some way. 
+* create a program that makes an api call and displays the data in some way. 
 * Ideate one or more concepts for a project. 
 * Read [Feminist server manifesto](https://areyoubeingserved.constantvzw.org/Summit_afterlife.xhtml)
 * Optional reading Joana Moll [Deep Carbon](https://researchvalues2018.wordpress.com/2018/01/03/joana-moll-deep-carbon/).
