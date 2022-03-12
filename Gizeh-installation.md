@@ -20,4 +20,9 @@ Gizeh [documentation:]
   ```sudo port install cairo```  
   ```sudo port upgrade cairo```
 
-2) 
+2) Install Gizeh
+  ```pip install gizeh```
+
+3) Install requests
+   ```pip install requests```
+
