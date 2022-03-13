@@ -8,6 +8,8 @@ You can manage python requirements using a virtual environment.
 * Enter virtual environment
   ```source env/bin/activate```
   And you should see your command prompt then indicate that you are in the virtual environment (env)
+* to exit the virtual environment:
+  ```deactivate```
 
 Gizeh [documentation:]
 
