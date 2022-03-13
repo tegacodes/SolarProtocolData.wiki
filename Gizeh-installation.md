@@ -1,9 +1,9 @@
 ## Mac
 
-We recommend developing in a virtual environment.
+You can manage python requirements using a virtual environment.
 * cd into the gizeh folder
   ```cd "path to gizeh/examples/solar-protocol folder"```
-* Create a virtual environment here
+* Create a virtual environment called env
   ```python3 -m venv env```
 * Enter virtual environment
   ```source env/bin/activate```
